@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/Dynatrace/fm-provider-test-harness/compare/v2.0.0...v2.0.1) (2026-12-03)
+
+
+### 🧹 Chore
+
+* **deps-dev:** bump prettier ([#27](https://github.com/Dynatrace/fm-provider-test-harness/issues/27)) ([62f9d14](https://github.com/Dynatrace/fm-provider-test-harness/commit/62f9d146fab5d05f849b2ea0214a850788689725))
+
 ## [2.0.0](https://github.com/Dynatrace/fm-provider-test-harness/compare/v1.4.0...v2.0.0) (2026-11-23)
 
 
